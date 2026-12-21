@@ -7,6 +7,8 @@ authors:
   - name: "Tim Pengembang Itera Atmospheric Seeing Tools"
     affiliation: "Observatorium Astronomi Itera Lampung, Institut Teknologi Sumatera"
 license: MIT
+repository-code: "https://github.com/oail-itera/itera-atmospheric-seeing-tools"
+url: "https://github.com/oail-itera/itera-atmospheric-seeing-tools"
 version: "1.0.0"
 date-released: "2026-12-20"
 keywords:

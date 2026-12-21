@@ -4,16 +4,19 @@ Alat web untuk menghitung **seeing atmosfer** dari citra *star trail*: teleskop 
 
 Dikembangkan untuk Observatorium Astronomi Itera Lampung (OAIL), Institut Teknologi Sumatera.
 
+Repositori: <https://github.com/oail-itera/itera-atmospheric-seeing-tools>
+
 ![Tampilan aplikasi](docs/screenshot.jpg)
 
-## Menjalankan
+## Menjalankan (penggunaan lokal)
 
-Aplikasi ini berupa satu berkas `index.html` tanpa server dan tanpa instalasi.
+> **Aplikasi ini ditujukan untuk penggunaan lokal saja.** Jalankan di komputer Anda sendiri. Aplikasi ini tidak di-host sebagai layanan web publik.
 
-- **Daring:** buka halaman GitHub Pages repositori ini (lihat bagian *Rilis di GitHub Pages*).
-- **Luring:** unduh `index.html`, lalu buka dengan Chrome, Edge, atau Firefox.
+1. Unduh berkas HTML dari halaman [Releases](https://github.com/oail-itera/itera-atmospheric-seeing-tools/releases) (atau `index.html` dari repositori ini).
+2. Buka berkasnya dengan Chrome, Edge, atau Firefox, tanpa server dan tanpa instalasi.
+3. Unggah citra trail bintang (FITS, TIFF, PNG, atau JPG).
 
-Semua pengolahan berjalan di browser, dan citra tidak dikirim ke server mana pun. Koneksi internet hanya dipakai untuk memuat font (Google Fonts) dan pustaka pembaca TIFF (UTIF.js) saat berkas TIFF dibuka.
+Semua pengolahan berjalan di browser, dan citra tidak dikirim ke server mana pun. Koneksi internet hanya dipakai untuk memuat font (Google Fonts) dan pustaka pembaca TIFF (UTIF.js) saat berkas TIFF dibuka. Tanpa internet, aplikasi tetap berjalan dengan font sistem, dan berkas FITS, PNG, serta JPG tetap bisa dibuka.
 
 ## Fitur
 
@@ -38,12 +41,6 @@ Semua pengolahan berjalan di browser, dan citra tidak dikirim ke server mana pun
 | Koreksi zenit | `ε_zenit = ε · X^(−3/5)` (airmass Kasten–Young) |
 
 Batasan, sampling, dan sumber galat dijelaskan di bagian *Metode dan batasan* di dalam aplikasi.
-
-## Rilis di GitHub Pages
-
-1. Buat repositori baru, misalnya `itera-atmospheric-seeing-tools`, lalu unggah semua berkas ini.
-2. Buka **Settings → Pages**, pilih **Deploy from a branch**, branch `main`, folder `/ (root)`, lalu **Save**.
-3. Setelah beberapa menit, aplikasi tersedia di `https://<nama-pengguna>.github.io/itera-atmospheric-seeing-tools/`.
 
 ## Cara mengutip
 

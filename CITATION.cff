@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Bila Anda memakai perangkat lunak ini, mohon kutip sebagai berikut."
+title: "Itera Atmospheric Seeing Tools"
+abstract: "Alat web untuk menghitung seeing atmosfer dari citra star trail (teleskop tanpa tracking) dengan mengukur lebar dan goyangan centroid jejak bintang."
+type: software
+authors:
+  - name: "Tim Pengembang Itera Atmospheric Seeing Tools"
+    affiliation: "Observatorium Astronomi Itera Lampung, Institut Teknologi Sumatera"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-20"
+keywords:
+  - astronomy
+  - seeing
+  - star trail
+  - site testing
+  - FITS

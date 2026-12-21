@@ -1,0 +1,7 @@
+# data pengamatan besar sebaiknya tidak ikut repositori
+*.fits
+*.fit
+*.fts
+*.FITS
+.DS_Store
+Thumbs.db

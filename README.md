@@ -4,19 +4,24 @@ Alat web untuk menghitung **seeing atmosfer** dari citra *star trail*: teleskop 
 
 Dikembangkan untuk Observatorium Astronomi Itera Lampung (OAIL), Institut Teknologi Sumatera.
 
-Repositori: <https://github.com/oail-itera/itera-atmospheric-seeing-tools>
+Versi web: <https://oail-itera.github.io/itera-atmospheric-seeing-tools/> · Repositori: <https://github.com/oail-itera/itera-atmospheric-seeing-tools>
 
 ![Tampilan aplikasi](docs/screenshot.jpg)
 
-## Menjalankan (penggunaan lokal)
+## Menjalankan
 
-> **Aplikasi ini ditujukan untuk penggunaan lokal saja.** Jalankan di komputer Anda sendiri. Aplikasi ini tidak di-host sebagai layanan web publik.
+Ada dua cara memakai aplikasi ini. Keduanya identik dan sama-sama mengolah citra **hanya di browser Anda**.
 
-1. Unduh berkas HTML dari halaman [Releases](https://github.com/oail-itera/itera-atmospheric-seeing-tools/releases) (atau `index.html` dari repositori ini).
-2. Buka berkasnya dengan Chrome, Edge, atau Firefox, tanpa server dan tanpa instalasi.
-3. Unggah citra trail bintang (FITS, TIFF, PNG, atau JPG).
+| Cara | Langkah |
+|---|---|
+| **Web** | Buka <https://oail-itera.github.io/itera-atmospheric-seeing-tools/>, lalu unggah citra. |
+| **Unduh (luring)** | Unduh berkas HTML dari halaman [Releases](https://github.com/oail-itera/itera-atmospheric-seeing-tools/releases), buka dengan Chrome, Edge, atau Firefox, lalu unggah citra. |
 
-Semua pengolahan berjalan di browser, dan citra tidak dikirim ke server mana pun. Koneksi internet hanya dipakai untuk memuat font (Google Fonts) dan pustaka pembaca TIFF (UTIF.js) saat berkas TIFF dibuka. Tanpa internet, aplikasi tetap berjalan dengan font sistem, dan berkas FITS, PNG, serta JPG tetap bisa dibuka.
+### Privasi: citra tidak diunggah ke mana pun
+
+Walaupun dibuka dari GitHub Pages, aplikasi ini **tidak mengirim citra atau hasil perhitungan ke server mana pun**. GitHub hanya mengirimkan berkas `index.html` ke browser Anda. Setelah itu, membaca FITS/TIFF/PNG/JPG, mendeteksi jejak, fitting, dan membuat CSV semuanya berjalan di komputer Anda. Aplikasi ini tidak memakai server, basis data, akun, cookie, atau analitik.
+
+Koneksi internet hanya dipakai untuk memuat font (Google Fonts) dan, saat membuka TIFF, pustaka pembacanya (UTIF.js dari jsDelivr). Permintaan itu hanya mengambil kode dan font, tanpa data Anda. Tanpa internet, aplikasi tetap berjalan dengan font sistem, dan berkas FITS, PNG, serta JPG tetap bisa dibuka.
 
 ## Fitur
 
@@ -41,6 +46,14 @@ Semua pengolahan berjalan di browser, dan citra tidak dikirim ke server mana pun
 | Koreksi zenit | `ε_zenit = ε · X^(−3/5)` (airmass Kasten–Young) |
 
 Batasan, sampling, dan sumber galat dijelaskan di bagian *Metode dan batasan* di dalam aplikasi.
+
+## Mengaktifkan GitHub Pages (untuk pengelola)
+
+1. Buka **Settings → Pages** di repositori ini.
+2. Pada **Build and deployment**, pilih *Source*: **Deploy from a branch**, branch **main**, folder **/ (root)**, lalu **Save**.
+3. Tunggu beberapa menit sampai alamat <https://oail-itera.github.io/itera-atmospheric-seeing-tools/> aktif.
+
+GitHub Pages gratis untuk repositori publik. Setiap commit ke `main` otomatis memperbarui versi web.
 
 ## Cara mengutip
 

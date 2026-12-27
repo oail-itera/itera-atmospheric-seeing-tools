@@ -23,6 +23,8 @@ Walaupun dibuka dari GitHub Pages, aplikasi ini **tidak mengirim citra atau hasi
 
 Koneksi internet hanya dipakai untuk memuat font (Google Fonts) dan, saat membuka TIFF, pustaka pembacanya (UTIF.js dari jsDelivr). Permintaan itu hanya mengambil kode dan font, tanpa data Anda. Tanpa internet, aplikasi tetap berjalan dengan font sistem, dan berkas FITS, PNG, serta JPG tetap bisa dibuka.
 
+Riwayat perubahan ada di [`CHANGELOG.md`](CHANGELOG.md).
+
 ## Fitur
 
 - Membaca **FITS** (BITPIX 8/16/32/−32/−64), **TIFF 16-bit**, PNG, dan JPG.

@@ -9,8 +9,8 @@ authors:
 license: MIT
 repository-code: "https://github.com/oail-itera/itera-atmospheric-seeing-tools"
 url: "https://oail-itera.github.io/itera-atmospheric-seeing-tools/"
-version: "1.0.0"
-date-released: "2026-12-20"
+version: "1.0.1"
+date-released: "2026-12-27"
 keywords:
   - astronomy
   - seeing
